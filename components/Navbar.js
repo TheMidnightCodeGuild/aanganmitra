@@ -7,7 +7,7 @@ const Navbar = () => {
 
   return (
     <nav className="fixed top-0 w-full bg-[#222222] backdrop-blur-sm z-50 shadow-md">
-      <div className="lg:max-w-[1300px] py-4 sm:py-6 mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="lg:max-w-[1300px] py-4 sm:py-2 mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 sm:h-20">
           <div className="flex-shrink-0 ">
             <Link href="/" className="flex items-center">
@@ -16,7 +16,7 @@ const Navbar = () => {
                 alt="Aanganmitra Logo"
                 width={160}
                 height={45}
-                className="object-cover w-[100px] sm:w-[130px] h-auto scale-90"
+                className="object-cover w-[100px] sm:w-[130px] h-auto scale-72"
                 priority
               />
             </Link>

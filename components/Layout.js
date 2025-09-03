@@ -4,7 +4,7 @@ import Footer from "./Footer";
 
 const Layout = ({
   children,
-  title = "Aanganmitra - Your Trusted Real Estate Partner",
+  title = "Apno ka Aangan - Aangan MItra",
   description = "Aanganmitra is a leading real estate brokerage firm helping you find your dream property with expert guidance and personalized service.",
 }) => {
   return (
