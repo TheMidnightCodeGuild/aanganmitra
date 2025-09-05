@@ -9,15 +9,6 @@ const Places = () => {
   const slides = [
     {
       id: 1,
-      category: "BUSINESSES",
-      title: "L&T Finance",
-      description:
-        "We have been part of countless family celebrations, like moving from a rented place to a dream home in a prime locality. Every milestone matters, and our comprehensive property services make these moments even more memorable.",
-      buttonText: "Read More →",
-      image: "/images/building1.jpg", // Replace with actual image path
-    },
-    {
-      id: 2,
       category: "RESIDENTIAL",
       title: "Premium Apartments",
       description:
@@ -26,7 +17,7 @@ const Places = () => {
       image: "/images/building2.jpg", // Replace with actual image path
     },
     {
-      id: 3,
+      id: 2,
       category: "COMMERCIAL",
       title: "Office Spaces",
       description:
@@ -136,59 +127,6 @@ const Places = () => {
               </div>
             </motion.div>
           </AnimatePresence>
-
-          {/* Slide indicators - Always visible */}
-          <div className="flex justify-center space-x-2 mt-4 sm:mt-6">
-            {slides.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => goToSlide(index)}
-                className={`w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full transition-all duration-300 ${
-                  index === currentSlide ? "bg-white w-4 sm:w-6" : "bg-white/50"
-                }`}
-              />
-            ))}
-          </div>
-
-          {/* Navigation arrows - Hidden on mobile, visible on larger screens */}
-          <div className="hidden md:block">
-            <button
-              onClick={prevSlide}
-              className="absolute left-2 lg:left-4 top-1/2 transform -translate-y-1/2 bg-white/20 hover:bg-white/30 text-white p-1.5 sm:p-2 rounded-full transition-all duration-300 z-10"
-            >
-              <svg
-                className="w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M15 19l-7-7 7-7"
-                />
-              </svg>
-            </button>
-            <button
-              onClick={nextSlide}
-              className="absolute right-2 lg:right-4 top-1/2 transform -translate-y-1/2 bg-white/20 hover:bg-white/30 text-white p-1.5 sm:p-2 rounded-full transition-all duration-300 z-10"
-            >
-              <svg
-                className="w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M9 5l7 7-7 7"
-                />
-              </svg>
-            </button>
-          </div>
 
           {/* Touch/Swipe area for mobile navigation */}
           <div className="block md:hidden">

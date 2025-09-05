@@ -7,12 +7,7 @@ const Hero = () => {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   // Array of background images for the carousel
-  const backgroundImages = [
-    "/images/img1.jpg",
-    "/images/img2.jpg",
-    "/images/img1.jpg",
-    "/images/img1.jpg",
-  ];
+  const backgroundImages = ["/images/img1.jpg", "/images/img2.jpg"];
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -36,7 +31,7 @@ const Hero = () => {
       <AnimatePresence mode="wait">
         <motion.div
           key={currentImageIndex}
-          className="absolute inset-0"
+          className="absolute inset-0 blur-xs"
           style={{
             backgroundImage: `url(${backgroundImages[currentImageIndex]})`,
             backgroundSize: "cover",
