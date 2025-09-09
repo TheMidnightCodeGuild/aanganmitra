@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://aanganmitra.co.in
+
+# Sitemaps
+Sitemap: https://aanganmitra.co.in/sitemap.xml

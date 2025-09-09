@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <Layout>
       <Hero />
-      <Places />
+      {/* <Places /> */}
       <About />
       <Services />
       <Contact />
